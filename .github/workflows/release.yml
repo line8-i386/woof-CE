@@ -8,11 +8,11 @@ on:
       name:
         description: 'Human-readable name'
         required: true
-        default: 'JammyPup64 CE'
+        default: 'F96_CE-4'
       version:
         description: 'Version number'
         required: true
-        default: '10.0'
+        default: '9.6'
       suffix:
         description: 'Release name suffix, with leading -'
         required: false
@@ -28,15 +28,15 @@ on:
       compat-distro-version:
         description: 'Compatible distro version'
         required: false
-        default: 'jammy64'
+        default: 'focal64'
       kernel:
         description: 'Kernel version'
         required: false
-        default: '5.15.x'
+        default: '7.3.x'
       prefix:
         description: 'File name prefix'
         required: false
-        default: 'jammypup64ce'
+        default: 'f96-ce_4'
       release:
         type: boolean
         description: 'Upload release draft'
@@ -48,6 +48,9 @@ on:
           - ubuntu-22.04
           - ubuntu-24.04
         default: 'ubuntu-22.04'
+
+permissions:
+  contents: write
 
 jobs:
   build:
