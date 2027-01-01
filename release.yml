@@ -8,7 +8,7 @@ on:
       name:
         description: 'Human-readable name'
         required: true
-        default: 'F96_CE-4'
+        default: 'F96.3_CE-4'
       version:
         description: 'Version number'
         required: true
@@ -32,7 +32,7 @@ on:
       kernel:
         description: 'Kernel version'
         required: false
-        default: '6.12.x'
+        default: '6.18.x'
       prefix:
         description: 'File name prefix'
         required: false
